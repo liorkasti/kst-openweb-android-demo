@@ -16,10 +16,12 @@ import spotIm.sdk.OpenWeb
 
 fun getPreConversationFragment(callback: SpotCallback<Fragment>) {
 
-    val customPreConversationStyle = OWPreConversationStyle.Custom(numberOfComments = 3)
+    val customPreConversationStyle = OWPreConversationStyle.Custom(numberOfComments = 5)
 
     val additionalSettings = OWAdditionalSettings(
         preConversationSettings = OWPreConversationSettings(preConversationStyle = customPreConversationStyle)
+//      preConversationSettings = OWPreConversationSettings(preConversationStyle = OWPreConversationStyle.Compact)
+
     )
 
     val articleSettings =
@@ -34,7 +36,7 @@ fun getPreConversationFragment(callback: SpotCallback<Fragment>) {
             )
         )
     OpenWeb.manager.ui.flows.fragments.getPreConversation(
-        postId = "POST_ID",
+        postId = "sdk1",
         articleSettings = articleSettings,
         additionalSettings = additionalSettings,
         flowActionsCallback =

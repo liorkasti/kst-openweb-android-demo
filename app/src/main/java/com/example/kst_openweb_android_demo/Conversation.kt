@@ -10,9 +10,17 @@ import spotIm.common.api.model.OWFlowSourceType
 import spotIm.common.api.model.settings.OWAdditionalSettings
 import spotIm.common.api.model.settings.article.OWArticleInformationStrategy
 import spotIm.common.api.model.settings.article.OWArticleSettings
+import spotIm.common.api.model.settings.conversation.OWConversationSettings
+import spotIm.common.api.model.settings.conversation.style.OWConversationStyle
 import spotIm.sdk.OpenWeb
 
 fun getConversationFragment(callback: SpotCallback<Fragment>) {
+    val customConversationStyle = OWConversationStyle.Compact
+
+    val additionalSettings = OWAdditionalSettings(
+        conversationSettings = OWConversationSettings(conversationStyle = customConversationStyle)
+    )
+
     val articleSettings =
         OWArticleSettings(
             articleInformationStrategy =
@@ -26,9 +34,9 @@ fun getConversationFragment(callback: SpotCallback<Fragment>) {
         )
 
     OpenWeb.manager.ui.flows.fragments.getConversation(
-        postId = "POST_ID", // Replace with your actual post ID
+        postId = "sdk1", // Replace with your actual post ID
         articleSettings = articleSettings,
-        additionalSettings = OWAdditionalSettings(),
+        additionalSettings = additionalSettings,
         flowActionsCallback =
         object : OWFlowActionsCallbacks {
             override fun callback(

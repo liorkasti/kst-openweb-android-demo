@@ -28,7 +28,8 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun loadPreConversationFragment() {
-        getPreConversationFragment(
+//        getPreConversationFragment(
+        getConversationFragment(
             object : SpotCallback<Fragment> {
                 override fun onSuccess(fragment: Fragment) {
                     supportFragmentManager

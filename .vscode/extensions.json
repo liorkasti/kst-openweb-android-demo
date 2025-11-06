@@ -1,0 +1,59 @@
+{
+  "recommendations": [
+    // Kotlin & Android Development
+    "fwcd.kotlin",
+    "mathiasfrohlich.kotlin",
+    "vscjava.vscode-java-pack",
+    "vscjava.vscode-gradle",
+    "redhat.java",
+    "vscjava.vscode-java-debug",
+    "vscjava.vscode-java-test",
+    "vscjava.vscode-java-dependency",
+    
+    // iOS & Swift Development
+    "swiftlang.swift-vscode",
+    "llvm-vs-code-extensions.lldb-dap",
+    
+    // React Native (for your bridge work)
+    "msjsdiag.vscode-react-native",
+    "dsznajder.es7-react-js-snippets",
+    
+    // Mobile Development Tools
+    "alefragnani.project-manager",
+    "gruntfuggly.todo-tree",
+    
+    // XML & Resources
+    "redhat.vscode-xml",
+    "dotjoshjohnson.xml",
+    
+    // Git & Version Control
+    "eamodio.gitlens",
+    "mhutchie.git-graph",
+    
+    // Code Quality & Formatting
+    "editorconfig.editorconfig",
+    "esbenp.prettier-vscode",
+    
+    // Debugging & Testing
+    "hbenl.vscode-test-explorer",
+    
+    // Productivity
+    "christian-kohler.path-intellisense",
+    "visualstudioexptteam.vscodeintellicode",
+    "usernamehw.errorlens",
+    "wayou.vscode-todo-highlight",
+    
+    // Documentation
+    "yzhang.markdown-all-in-one",
+    "bierner.markdown-preview-github-styles",
+    
+    // JSON & Configuration
+    "zainchen.json",
+    
+    // Docker (for CI/CD and containerized builds)
+    "ms-azuretools.vscode-docker",
+    
+    // REST API Testing (for backend integration)
+    "humao.rest-client"
+  ]
+}

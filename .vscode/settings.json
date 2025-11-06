@@ -1,0 +1,107 @@
+{
+  // Kotlin Settings
+  "kotlin.languageServer.enabled": true,
+  "kotlin.languageServer.path": "",
+  "kotlin.compiler.jvm.target": "1.8",
+  "kotlin.linting.enabled": true,
+  "kotlin.debugAdapter.enabled": true,
+  "kotlin.trace.server": "verbose",
+  "kotlin.inlayHints.typeHints": true,
+  "kotlin.inlayHints.parameterHints": true,
+  "kotlin.completion.snippets.enabled": true,
+  
+  // Java Settings
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.jdt.ls.vmargs": "-XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx2G -Xms100m",
+  "java.import.gradle.enabled": true,
+  "java.import.gradle.wrapper.enabled": true,
+  
+  // Files
+  "files.exclude": {
+    "**/.gradle": true,
+    "**/.idea": true,
+    "**/build": true,
+    "**/*.iml": true,
+    ".DS_Store": true
+  },
+  
+  // Search
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/bower_components": true,
+    "**/*.code-search": true,
+    "**/build": true,
+    "**/.gradle": true
+  },
+  
+  // Editor
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit"
+  },
+  "editor.rulers": [120],
+  "editor.tabSize": 4,
+  "editor.insertSpaces": true,
+  
+  // XML Formatting
+  "[xml]": {
+    "editor.tabSize": 4
+  },
+  
+  // Kotlin Formatting
+  "[kotlin]": {
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true
+  },
+  
+  // Swift Formatting
+  "[swift]": {
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true
+  },
+  
+  // JavaScript/TypeScript (for React Native)
+  "[javascript]": {
+    "editor.tabSize": 2
+  },
+  "[typescript]": {
+    "editor.tabSize": 2
+  },
+  "[javascriptreact]": {
+    "editor.tabSize": 2
+  },
+  "[typescriptreact]": {
+    "editor.tabSize": 2
+  },
+  
+  // Gradle
+  "gradle.nestedProjects": true,
+  "gradle.autoDetect": "on",
+  
+  // Android
+  "files.associations": {
+    "*.kt": "kotlin",
+    "*.kts": "kotlin"
+  },
+  
+  // Terminal
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  
+  // Git
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  
+  // Error Lens
+  "errorLens.enabled": true,
+  
+  // TODO Highlight
+  "todohighlight.isEnable": true,
+  "todohighlight.keywords": [
+    "TODO:",
+    "FIXME:",
+    "NOTE:",
+    "HACK:",
+    "XXX:"
+  ]
+}
